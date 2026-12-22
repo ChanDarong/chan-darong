@@ -1,0 +1,50 @@
+[
+    {
+        "title": "DPlex",
+        "type": "personal",
+        "url": "http://dplex.vercel.app/",
+        "description": "A movie website I build to learn Next.js",
+        "image": "/images/projects/dplex.png",
+        "logo": "/images/projects/dplexlogo.png"
+    },
+    {
+        "title": "Dynashopkh",
+        "type": "client",
+        "url": "https://dynashopkh.com",
+        "description": "A game topup website.",
+        "image": "/images/projects/dynashopkh.png",
+        "logo": "/images/projects/dynashopkhlogo.png"
+    },
+    {
+        "title": "Houy Seang Store",
+        "type": "client",
+        "url": "https://houyseangstore.com/",
+        "description": "A game topup website.",
+        "image": "/images/projects/houyseangtopup.png",
+        "logo": "/images/projects/houyseanglogo.png"
+    },
+    {
+        "title": "MKR Topup",
+        "type": "client",
+        "url": "https://mkrtopup.com/",
+        "description": "A game topup website.",
+        "image": "/images/projects/mkrtopup.png",
+        "logo": "/images/projects/mkrlogo.png"
+    },
+    {
+        "title": "BT7 Topup",
+        "type": "client",
+        "url": "https://bt7topup.com/",
+        "description": "A game topup website.",
+        "image": "/images/projects/bt7topup.png",
+        "logo": "/images/projects/bt7logo.png"
+    },
+    {
+        "title": "TDN Topup",
+        "type": "client",
+        "url": "https://www.tdntopup.com/",
+        "description": "A game topup website.",
+        "image": "/images/projects/tdntopup.png",
+        "logo": "/images/projects/tdnlogo.webp"
+    }
+]
