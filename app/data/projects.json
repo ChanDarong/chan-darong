@@ -1,9 +1,9 @@
 [
     {
-        "title": "DPlex",
+        "title": "DHPlix",
         "type": "personal",
-        "url": "http://dplex.vercel.app/",
-        "description": "A movie website I build to learn Next.js",
+        "url": "https://dhplix.cc",
+        "description": "A movie streaming website I build to learn Next.js and to watch my favorite movies.",
         "image": "/images/projects/dplex.png",
         "logo": "/images/projects/dplexlogo.png"
     },

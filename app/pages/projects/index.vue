@@ -1,6 +1,15 @@
 <script setup lang="ts">
 
 import projects from '~/data/projects.json'
+const siteUrl = useRuntimeConfig().public.siteUrl
+
+useSeoMeta({
+  title: 'Projects',
+  description: 'Web projects by CHAN Darong — Laravel game topup platforms for clients and personal builds.',
+  ogUrl: `${siteUrl}/projects`,
+})
+
+useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/projects` }] })
 
 const currentProjects = ref(projects)
 const types = ['all', 'personal', 'client']

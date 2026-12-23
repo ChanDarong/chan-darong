@@ -1,3 +1,14 @@
+@theme {
+  --font-mono: "Courier Prime", Courier, monospace;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif; /* replaces default body font */
+  /* or add new family: */
+  --font-display: "Bricolage Grotesque", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
 @utility nav-link {
   position: relative;
 

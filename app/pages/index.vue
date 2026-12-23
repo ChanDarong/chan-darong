@@ -1,3 +1,32 @@
+<script setup lang="ts">
+const siteUrl = useRuntimeConfig().public.siteUrl
+const description = 'Portfolio of CHAN Darong, a web developer in Siem Reap, Cambodia specializing in Laravel — building websites, systems, and APIs with reliable, maintainable code.'
+
+useSeoMeta({
+  title: 'CHAN Darong — Laravel Web Developer in Siem Reap, Cambodia',
+  description,
+  ogUrl: siteUrl,
+  ogType: 'website',
+})
+
+useHead({
+  link: [{ rel: 'canonical', href: siteUrl }],
+  script: [{
+    type: 'application/ld+json',
+    textContent: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Person',
+      name: 'CHAN Darong',
+      jobTitle: 'Web Application Developer',
+      url: siteUrl,
+      image: `${siteUrl}/me/darong.jpg`,
+      sameAs: ['https://github.com/ChanDarong'],
+      address: { '@type': 'PostalAddress', addressLocality: 'Siem Reap', addressCountry: 'KH' },
+    }),
+  }],
+})
+</script>
+
 <template>
     <section>
         <p class="mb-4">

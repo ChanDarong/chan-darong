@@ -1,2 +1,4 @@
 User-Agent: *
 Disallow:
+
+Sitemap: https://chan-darong.vercel.app/sitemap.xml
