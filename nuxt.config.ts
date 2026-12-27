@@ -2,7 +2,13 @@
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineNuxtConfig({
-  modules: ['@nuxt/fonts', '@nuxt/icon/module', '@nuxt/image', '@nuxt/eslint', '@nuxt/content'],
+  modules: ['@nuxtjs/sitemap', '@nuxt/fonts', '@nuxt/icon/module', '@nuxt/image', '@nuxt/eslint', '@nuxt/content'],
+  site: {
+    url: 'https://chan-darong.vercel.app',
+  },
+  sitemap: {
+    zeroRuntime: true,
+  },
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],

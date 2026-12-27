@@ -1,8 +1,18 @@
+
+
 <template>
     <header class="flex flex-col-reverse gap-3 py-5 lg:flex-row justify-around items-center">
         <div class="flex flex-col gap-3">
             <h1 class="text-5xl font-bold">CHAN Darong</h1>
             <p class="text-2xl text-neutral-500">Web Application Developer</p>
+            <div class="flex gap-3 justify-center lg:justify-start">
+                <a href="https://github.com/ChanDarong" target="_blank" rel="noopener noreferrer">
+                    <Icon name="uil:github" size="24" style="color: #737373" />
+                </a>
+                <a href="https://t.me/DarongCHAN" target="_blank" rel="noopener noreferrer">
+                    <Icon name="uil:telegram" size="24" style="color: #737373" />
+                </a>
+            </div>
         </div>
         <div>
             <NuxtImg 
@@ -21,4 +31,7 @@
             <li><NuxtLink to="/blog" class="nav-link">Blog</NuxtLink></li>
         </ul>
     </nav>
+    <div class="flex justify-center my-5">
+        <hr class="w-[60%]">
+    </div>
 </template>
