@@ -11,19 +11,13 @@ useSeoMeta({
 
 useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/projects` }] })
 
-const currentProjects = ref(projects)
+const { data: projects } = await useAsyncData('projects', () => queryCollection('projects').all())
+
 const types = ['all', 'personal', 'client']
 const activeType = ref('all')
-
-function filterProjectsByType(type: string) {
-    activeType.value = type
-    if (type === 'all') {
-        currentProjects.value = projects
-        return
-    }
-    currentProjects.value = projects.filter(project => project.type === type)
-}
-
+const currentProjects = computed(() =>
+  (projects.value ?? []).filter(p => activeType.value === 'all' || p.type === activeType.value),
+)
 </script>
 <template>
     <section>
@@ -36,7 +30,7 @@ function filterProjectsByType(type: string) {
                     'hover:text-black': activeType !== type,
                     'text-white bg-black border-black': activeType === type
                 }"
-                @click="filterProjectsByType(type)"
+                @click="activeType = type"
             >
                 # {{ type }}
             </div>

@@ -12,5 +12,17 @@ export default defineContentConfig({
         sitemap: z.object({}).optional(),
       }),
     }),
+    projects: defineCollection({
+      type: 'data',
+      source: 'projects/*.json',
+      schema: z.object({
+        title: z.string(),
+        type: z.enum(['personal', 'client']),
+        url: z.string(),
+        description: z.string(),
+        image: z.string().optional(),
+        logo: z.string().optional(),
+      }),
+    }),
   },
 })

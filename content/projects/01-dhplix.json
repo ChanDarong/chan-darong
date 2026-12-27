@@ -1,0 +1,8 @@
+{
+  "title": "DHPlix",
+  "description": "A movie streaming website I build to learn Next.js and to watch my favorite movies.",
+  "image": "/images/projects/dplex.png",
+  "logo": "/images/projects/dhplix.png",
+  "type": "personal",
+  "url": "https://dhplix.cc"
+}
