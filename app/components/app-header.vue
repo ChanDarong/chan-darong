@@ -7,10 +7,10 @@
             <p class="text-2xl text-neutral-500">Web Application Developer</p>
             <div class="flex gap-3 justify-center lg:justify-start">
                 <a href="https://github.com/ChanDarong" target="_blank" rel="noopener noreferrer">
-                    <Icon name="uil:github" size="24" style="color: #737373" />
+                    <Icon name="uil:github" size="24" class="text-[#737373]   hover:text-black" />
                 </a>
                 <a href="https://t.me/DarongCHAN" target="_blank" rel="noopener noreferrer">
-                    <Icon name="uil:telegram" size="24" style="color: #737373" />
+                    <Icon name="uil:telegram" size="24" class="text-[#737373] hover:text-black" />
                 </a>
             </div>
         </div>

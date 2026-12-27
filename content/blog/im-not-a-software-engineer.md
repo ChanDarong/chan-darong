@@ -1,8 +1,16 @@
 ---
 title: I'm Not a Software Engineer (Maybe)
+date: '2026-12-24'
 description: Learning to code for fun, losing that feeling in the AI era.
-date: 2026-12-24
-tags: [thoughts, ai, programming]
+navigation:
+  title: ''
+sitemap:
+  loc: /blog/im-not-a-software-engineer
+  lastmod: '2026-12-24'
+tags:
+  - thoughts
+  - ai
+  - programming
 ---
 
 This is 2026, the AI era. Everyone is using AI to build something great and amazing to solve people's problems. At the same time, I feel like I'm not a software engineer anymore.

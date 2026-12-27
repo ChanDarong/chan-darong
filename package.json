@@ -10,6 +10,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@comark/vue": "^0.11.0",
     "@nuxt/content": "^3.17.1",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/fonts": "^1.2.2",
@@ -20,9 +21,13 @@
     "better-sqlite3": "^13.2.0",
     "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
+    "nuxt-studio": "^1.8.2",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.46",
     "vue-router": "^5.5.3",
     "vue-tsc": "^3.4.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.20"
   }
 }

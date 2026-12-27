@@ -1,6 +1,5 @@
 <script setup lang="ts">
 
-import projects from '~/data/projects.json'
 const siteUrl = useRuntimeConfig().public.siteUrl
 
 useSeoMeta({

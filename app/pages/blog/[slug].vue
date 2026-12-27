@@ -22,7 +22,7 @@ useHead({ link: [{ rel: 'canonical', href: `${siteUrl}${route.path}` }] })
 </script>
 
 <template>
-    <article v-if="post" class="post-body">
+    <article v-if="post" class="">
         <section class="mb-10">
           <h1 class="text-4xl">{{ post.title }}</h1>
           <div class="text-neutral-500 my-2">
@@ -42,7 +42,7 @@ useHead({ link: [{ rel: 'canonical', href: `${siteUrl}${route.path}` }] })
           </div>
           <hr>
         </section>
-        <ContentRenderer :value="post" />
-        <hr>
+        <ContentRenderer :value="post" class="prose dark:prose-invert" />
+        <hr class="mt-10 mb-5">
     </article>
 </template>
