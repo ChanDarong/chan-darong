@@ -1,8 +1,10 @@
 @theme {
   --font-mono: "Courier Prime", Courier, monospace;
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif; /* replaces default body font */
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif; /* replaces default body font */
   /* or add new family: */
+  --font-josefin: "Josefin Sans", sans-serif;
   --font-display: "Bricolage Grotesque", sans-serif;
+  --font-bibo-caps: "Bilbo Swash Caps", cursive;
 }
 
 body {

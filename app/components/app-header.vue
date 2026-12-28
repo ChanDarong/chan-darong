@@ -1,10 +1,10 @@
 
 
 <template>
-    <header class="flex flex-col-reverse gap-3 py-5 lg:flex-row justify-around items-center">
+    <header class="flex flex-col-reverse gap-5 lg:gap-3 py-5 lg:flex-row justify-around items-center">
         <div class="flex flex-col gap-3">
-            <h1 class="text-5xl font-bold">CHAN Darong</h1>
-            <p class="text-2xl text-neutral-500">Web Application Developer</p>
+            <h1 class="text-5xl font-bibo-caps text-center lg:text-start">Chan Darong</h1>
+            <p class="text-2xl text-neutral-500 font-josefin text-center lg:text-start">Web Application Developer</p>
             <div class="flex gap-3 justify-center lg:justify-start">
                 <a href="https://github.com/ChanDarong" target="_blank" rel="noopener noreferrer">
                     <Icon name="uil:github" size="24" class="text-[#737373]   hover:text-black" />
@@ -21,10 +21,11 @@
                 fit="cover"
                 width="160"
                 height="160"
+                class="rounded-lg"
             />
         </div>
     </header>
-    <nav class="uppercase tracking-widest text-xs py-5 sticky top-0 bg-neutral-200/90 z-10">
+    <nav class="uppercase tracking-widest text-xs py-5 sticky top-0 bg-neutral-100/90 z-10">
         <ul class="flex gap-4 justify-center">
             <li><NuxtLink to="/" class="nav-link">Home</NuxtLink></li>
             <li><NuxtLink to="/projects" class="nav-link">Projects</NuxtLink></li>
