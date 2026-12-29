@@ -6,10 +6,10 @@
             <h1 class="text-5xl font-bibo-caps text-center lg:text-start">Chan Darong</h1>
             <p class="text-2xl text-neutral-500 font-josefin text-center lg:text-start">Web Application Developer</p>
             <div class="flex gap-3 justify-center lg:justify-start">
-                <a href="https://github.com/ChanDarong" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/ChanDarong" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                     <Icon name="uil:github" size="24" class="text-[#737373]   hover:text-black" />
                 </a>
-                <a href="https://t.me/DarongCHAN" target="_blank" rel="noopener noreferrer">
+                <a href="https://t.me/DarongCHAN" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
                     <Icon name="uil:telegram" size="24" class="text-[#737373] hover:text-black" />
                 </a>
             </div>
@@ -32,7 +32,8 @@
             <li><NuxtLink to="/blog" class="nav-link">Blog</NuxtLink></li>
         </ul>
     </nav>
-    <div class="flex justify-center my-5">
-        <hr class="w-[60%]">
+    <div class="flex justify-center">
+        <!-- <hr class="w-[60%]"> -->
+        <div class="font-tacteing text-5xl">3</div>
     </div>
 </template>

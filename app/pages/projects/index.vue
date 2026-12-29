@@ -34,7 +34,7 @@ const currentProjects = computed(() =>
                 # {{ type }}
             </div>
         </div>
-        <ul class="flex flex-col gap-4 mt-10">
+        <ul class="flex flex-col mt-10">
             <li v-for="project in currentProjects" :key="project.title" class="gap-4 py-4 border-b border-neutral-300">
                 <a :href="project.url" target="_blank" rel="noopener noreferrer" class="flex justify-between items-center gap-4 w-full">
                     <div>

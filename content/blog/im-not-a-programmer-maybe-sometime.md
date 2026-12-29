@@ -1,5 +1,5 @@
 ---
-title: I'm Not a Software Engineer (Maybe)
+title: I'm Not a Programmer (Maybe sometime)
 date: '2026-12-24'
 description: Learning to code for fun, losing that feeling in the AI era.
 navigation:

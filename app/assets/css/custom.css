@@ -1,7 +1,16 @@
+@font-face {
+  font-family: "Tacteing";
+  src: url("/fonts/Tacteing.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
   --font-mono: "Courier Prime", Courier, monospace;
   --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif; /* replaces default body font */
   /* or add new family: */
+  --font-tacteing: "Tacteing", sans-serif;
   --font-josefin: "Josefin Sans", sans-serif;
   --font-display: "Bricolage Grotesque", sans-serif;
   --font-bibo-caps: "Bilbo Swash Caps", cursive;
