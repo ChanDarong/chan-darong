@@ -53,7 +53,7 @@ useHead({ link: [{ rel: 'canonical', href: `${siteUrl}${route.path}` }] })
           </div>
           <hr>
         </section>
-        <ContentRenderer :value="post" class="prose dark:prose-invert" />
+        <ContentRenderer :value="post" class="prose dark:prose-invert max-w-none" />
         <hr class="mt-10 mb-5">
     </article>
 </template>

@@ -1,10 +1,16 @@
+<script setup lang="ts">
 
+const { data: about } = await useAsyncData(`about`, () =>
+  queryCollection('about').first(),
+)
+
+</script>
 
 <template>
     <header class="flex flex-col-reverse gap-5 lg:gap-3 py-5 lg:flex-row justify-around items-center">
         <div class="flex flex-col gap-3">
-            <h1 class="text-5xl font-bibo-caps text-center lg:text-start">Chan Darong</h1>
-            <p class="text-2xl text-neutral-500 font-josefin text-center lg:text-start">Web Application Developer</p>
+            <h1 class="text-5xl font-bibo-caps text-center lg:text-start">{{ about?.my_name }}</h1>
+            <p class="text-2xl text-neutral-500 font-josefin text-center lg:text-start">{{ about?.my_position }}</p>
             <div class="flex gap-3 justify-center lg:justify-start">
                 <a href="https://github.com/ChanDarong" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                     <Icon name="uil:github" size="24" class="text-[#737373]   hover:text-black" />
@@ -16,8 +22,8 @@
         </div>
         <div>
             <NuxtImg 
-                src="/me/darong.jpg"
-                alt="CHAN Darong"
+                :src="about?.image || '/me/darong.jpg'"
+                :alt="about?.my_name || 'CHAN Darong'"
                 fit="cover"
                 width="160"
                 height="160"

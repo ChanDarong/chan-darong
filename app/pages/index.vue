@@ -25,16 +25,26 @@ useHead({
     }),
   }],
 })
+
+const { data: about } = await useAsyncData(`about`, () =>
+  queryCollection('about').first(),
+)
+
 </script>
 
 <template>
     <section>
-        <p class="mb-4">
-            Hello! My name is CHAN Darong. I'm a web developer specializing in Laravel. I build websites, systems, and APIs with a focus on functionality, structure, and maintainability. I comfortable working with backend systems and database structures, with a strong focus on delivering reliable and efficient code. I enjoy solving complex problems and continuously improving existing systems.
-        </p>
-        <p class="mb-4">
-            Currently, I'm working full-time as a Laravel developer in Siem Reap, Cambodia. I contribute to the creation and maintenance of web applications, ensuring they meet high standards of performance and reliability.
-        </p>
+        <template v-if="about">
+            <ContentRenderer :value="about" class="prose dark:prose-invert max-w-none" />
+        </template>
+        <template v-else>
+            <p class="mb-4">
+                Hello! My name is CHAN Darong. I'm a web developer specializing in Laravel. I build websites, systems, and APIs with a focus on functionality, structure, and maintainability. I comfortable working with backend systems and database structures, with a strong focus on delivering reliable and efficient code. I enjoy solving complex problems and continuously improving existing systems.
+            </p>
+            <p class="mb-4">
+                Currently, I'm working full-time as a Laravel developer in Siem Reap, Cambodia. I contribute to the creation and maintenance of web applications, ensuring they meet high standards of performance and reliability.
+            </p>
+        </template>
     </section>
 
     <section class="mt-10">

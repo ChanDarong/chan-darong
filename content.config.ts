@@ -2,6 +2,15 @@ import { defineContentConfig, defineCollection, z } from '@nuxt/content'
 
 export default defineContentConfig({
   collections: {
+    about: defineCollection({
+      type: 'page',
+      source: 'about/*.md',
+      schema: z.object({
+        my_name: z.string(),
+        my_position: z.string(),
+        image: z.string().optional(),
+      }),
+    }),
     blog: defineCollection({
       type: 'page',
       source: 'blog/*.md',
